@@ -1,6 +1,12 @@
 # UMBRA benchmarks
 
-Results of UMBRA by CastelDazur, our AI-assisted security-testing tooling, on two public, intentionally vulnerable applications. December 2026.
+We check websites and APIs for security problems. Our tool is **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine. Every finding is checked by hand before it reaches you.
+
+Below are its results on two public applications built to be vulnerable, so you can judge it before you talk to us.
+
+**Want your site, shop or API checked? [Get in touch](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)**
+
+## Results, December 2026
 
 | Target | What ran | Result |
 |---|---|---|
@@ -9,7 +15,7 @@ Results of UMBRA by CastelDazur, our AI-assisted security-testing tooling, on tw
 
 The two numbers measure different things and are not added together.
 
-## OWASP Juice Shop: 99 of 118
+### OWASP Juice Shop: 99 of 118
 
 The verification harness works through the app's challenges with a library of known techniques. A challenge counts only when Juice Shop's own scoreboard marks it solved, so there is no self-grading.
 
@@ -17,7 +23,7 @@ This shows the breadth of our checks. It is **not** the AI agent finding 99 vuln
 
 Severity: 13 critical, 53 high, 20 medium, 13 low. Data: [`data/juice-shop.json`](data/juice-shop.json).
 
-## VAmPI: 19 findings
+### VAmPI: 19 findings
 
 The AI agent tested a running VAmPI API over HTTP. It reported 19 findings, which cover 10 distinct defects: the agent sometimes reports the same problem twice in different words. Among them: SQL injection, mass assignment to admin, changing another user's password, JWT forgery with a hardcoded key, and an exposed debug console.
 
@@ -27,12 +33,46 @@ What it missed in this run:
 - ReDoS in email validation
 - unauthenticated listing of `GET /users/v1`
 
+We list misses on purpose. A report that only shows wins tells you little about what was not checked.
+
 Data: [`data/vampi.json`](data/vampi.json).
 
-## In a real audit
+## What you get from an audit
 
-Every finding that goes into a client report is checked by hand first. How findings are counted: [METHODOLOGY.md](METHODOLOGY.md).
+- **A summary for decision makers.** What is at risk, in plain words: customer data, accounts, payments, downtime.
+- **Details for developers.** For each problem: where it is, how to reproduce it, how serious it is, and a concrete fix.
+- **A re-test.** After you fix, we check the fixes and update the report.
 
-## License
+Findings are described in the terms security teams use: CWE, OWASP Top 10:2025, OWASP WSTG test IDs and CVSS 4.0 scores.
+
+See a **[sample report](sample-report.md)**, written from a run on OWASP Juice Shop.
+
+## How we work
+
+- **Active testing only with written permission** from the owner of the site, within an agreed list of targets and an agreed time window. The outside check looks only at what is already public.
+- **Nothing destructive.** No denial of service, no deleting or changing data, no social engineering, no testing of third-party platforms you do not control.
+- **Your data stays with us.** Testing runs on our machine in France (EU). A second AI model double-checks findings, and before anything is sent to it, personal data, credentials and tokens are masked on our machine.
+- **Every finding is reproduced by hand.** If we cannot reproduce it, it is not in your report.
+- **Confidential by default.** The report goes only to you. Nothing is published without your written consent.
+
+## Services
+
+| Service | From |
+|---|---|
+| Outside check: what an attacker can see of your site from the internet | 390 € |
+| Full audit, with your written permission | 990 € |
+| Security monitoring | 49 € / month |
+
+Exact scope and price depend on your site; current details are on [castel.studio](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).
+
+**[Get in touch](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** and tell us what you want checked. Please do not send passwords or details of a suspected weakness in the first message.
+
+## Repository
+
+| File | What it is |
+|---|---|
+| [`sample-report.md`](sample-report.md) | Sample audit report (Juice Shop, three findings) |
+| [`METHODOLOGY.md`](METHODOLOGY.md) | How the benchmark numbers were measured |
+| [`data/`](data/) | Raw results as JSON |
 
 Data and text: [CC BY 4.0](LICENSE).
