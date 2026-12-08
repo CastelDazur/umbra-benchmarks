@@ -67,6 +67,12 @@ Exact scope and price depend on your site; current details are on [castel.studio
 
 **[Get in touch](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** and tell us what you want checked. Please do not send passwords or details of a suspected weakness in the first message.
 
+## Further reading
+
+- [Penetration test vs vulnerability scan: which one you need](https://castel.studio/blog/penetration-test-vs-vulnerability-scan/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+- [Security headers: what they are and how to check yours](https://castel.studio/blog/security-headers-website/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+- [Website hacked? Signs and what to do in the first hours](https://castel.studio/blog/website-hacked-what-to-do/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+
 ## Repository
 
 | File | What it is |
