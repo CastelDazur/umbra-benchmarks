@@ -57,11 +57,11 @@ See a **[sample report](sample-report.md)**, written from a run on OWASP Juice S
 
 ## Services
 
-| Service | From |
+| Service | Price |
 |---|---|
-| Outside check: what an attacker can see of your site from the internet | 390 € |
-| Full audit, with your written permission | 990 € |
-| Security monitoring | 49 € / month |
+| **External website security check.** Your site through an attacker's eyes, looking only at what is public | express check free, full external diagnosis from 390 € |
+| **Penetration test, with your written permission.** 1 domain, up to 3 subdomains and 1 test account; re-test included | from 990 € |
+| **Website security monitoring** | from 49 € / month |
 
 Exact scope and price depend on your site; current details are on [castel.studio](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).
 
