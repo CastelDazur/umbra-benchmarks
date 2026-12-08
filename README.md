@@ -69,8 +69,6 @@ Exact scope and price depend on your site; current details are on each service p
 
 ## Further reading
 
-- [Website security check: what it covers](https://castel.studio/blog/website-security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
-- [OWASP Top 10 for small businesses](https://castel.studio/blog/owasp-top-10-small-business/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Penetration test vs vulnerability scan: which one you need](https://castel.studio/blog/penetration-test-vs-vulnerability-scan/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Security headers: what they are and how to check yours](https://castel.studio/blog/security-headers-website/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Website hacked? Signs and what to do in the first hours](https://castel.studio/blog/website-hacked-what-to-do/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
