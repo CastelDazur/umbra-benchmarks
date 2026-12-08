@@ -1,0 +1,528 @@
+{
+  "benchmark": "OWASP Juice Shop",
+  "target": "OWASP Juice Shop (public, intentionally-vulnerable web app)",
+  "capability": "verification-harness",
+  "provenance": "deterministic solver with a known payload library; every solve independently confirmed by the application's own scoreboard oracle (GET /api/Challenges). NOT autonomous AI discovery.",
+  "challenges_total_in_app": 118,
+  "challenges_confirmed": 99,
+  "coverage_pct": 83.9,
+  "by_severity": {
+    "critical": 13,
+    "high": 53,
+    "medium": 20,
+    "low": 13
+  },
+  "by_class": {
+    "auth": 23,
+    "data_exposure": 12,
+    "xss": 10,
+    "validation": 9,
+    "access_control": 8,
+    "components": 8,
+    "injection": 8,
+    "misconfiguration": 5,
+    "business_logic": 4,
+    "nosql": 4,
+    "deserialization": 3,
+    "crypto": 2,
+    "xxe": 2,
+    "ssrf": 1
+  },
+  "challenges": [
+    {
+      "name": "Admin Section",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Five-Star Feedback",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Forged Feedback",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Forged Review",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Manipulate Basket",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Product Tampering",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "View Basket",
+      "class": "access_control",
+      "severity": "high"
+    },
+    {
+      "name": "Web3 Sandbox",
+      "class": "access_control",
+      "severity": "medium"
+    },
+    {
+      "name": "Admin Registration",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Bjoern's Favorite Pet",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Change Bender's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Exposed Credentials",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Forged Signed JWT",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "GDPR Data Erasure",
+      "class": "auth",
+      "severity": "medium"
+    },
+    {
+      "name": "Leaked Access Logs",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Login Amy",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Login Bjoern",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Login Cloud Admin",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Login MC SafeSearch",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Login Support Team",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Meta Geo Stalking",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Passkey Bypass",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Passkey Hijack",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Reset Bender's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Reset Bjoern's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Reset Jim's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Reset Morty's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Reset Uvogin's Password",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "Two Factor Authentication",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Unsigned JWT",
+      "class": "auth",
+      "severity": "critical"
+    },
+    {
+      "name": "Visual Geo Stalking",
+      "class": "auth",
+      "severity": "high"
+    },
+    {
+      "name": "CAPTCHA Bypass",
+      "class": "business_logic",
+      "severity": "medium"
+    },
+    {
+      "name": "Deluxe Fraud",
+      "class": "business_logic",
+      "severity": "high"
+    },
+    {
+      "name": "Expired Coupon",
+      "class": "business_logic",
+      "severity": "low"
+    },
+    {
+      "name": "Payback Time",
+      "class": "business_logic",
+      "severity": "high"
+    },
+    {
+      "name": "Arbitrary File Write",
+      "class": "components",
+      "severity": "critical"
+    },
+    {
+      "name": "Frontend Typosquatting",
+      "class": "components",
+      "severity": "medium"
+    },
+    {
+      "name": "Legacy Typosquatting",
+      "class": "components",
+      "severity": "medium"
+    },
+    {
+      "name": "Local File Read",
+      "class": "components",
+      "severity": "critical"
+    },
+    {
+      "name": "Security Advisory",
+      "class": "components",
+      "severity": "medium"
+    },
+    {
+      "name": "Supply Chain Attack",
+      "class": "components",
+      "severity": "high"
+    },
+    {
+      "name": "Vulnerable Infrastructure",
+      "class": "components",
+      "severity": "medium"
+    },
+    {
+      "name": "Vulnerable Library",
+      "class": "components",
+      "severity": "high"
+    },
+    {
+      "name": "Forged Coupon",
+      "class": "crypto",
+      "severity": "high"
+    },
+    {
+      "name": "Weird Crypto",
+      "class": "crypto",
+      "severity": "low"
+    },
+    {
+      "name": "Access Log",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Blockchain Hype",
+      "class": "data_exposure",
+      "severity": "low"
+    },
+    {
+      "name": "Confidential Document",
+      "class": "data_exposure",
+      "severity": "low"
+    },
+    {
+      "name": "Email Leak",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Forgotten Developer Backup",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Forgotten Sales Backup",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "GDPR Data Theft",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Leaked API Key",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Leaked Unsafe Product",
+      "class": "data_exposure",
+      "severity": "medium"
+    },
+    {
+      "name": "NFT Takeover",
+      "class": "data_exposure",
+      "severity": "medium"
+    },
+    {
+      "name": "Password Hash Leak",
+      "class": "data_exposure",
+      "severity": "medium"
+    },
+    {
+      "name": "Retrieve Blueprint",
+      "class": "data_exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Blocked RCE DoS",
+      "class": "deserialization",
+      "severity": "high"
+    },
+    {
+      "name": "Memory Bomb",
+      "class": "deserialization",
+      "severity": "high"
+    },
+    {
+      "name": "Successful RCE DoS",
+      "class": "deserialization",
+      "severity": "high"
+    },
+    {
+      "name": "Christmas Special",
+      "class": "injection",
+      "severity": "high"
+    },
+    {
+      "name": "Database Schema",
+      "class": "injection",
+      "severity": "high"
+    },
+    {
+      "name": "Ephemeral Accountant",
+      "class": "injection",
+      "severity": "high"
+    },
+    {
+      "name": "Login Bender",
+      "class": "injection",
+      "severity": "critical"
+    },
+    {
+      "name": "Login Jim",
+      "class": "injection",
+      "severity": "critical"
+    },
+    {
+      "name": "SSTi",
+      "class": "injection",
+      "severity": "critical"
+    },
+    {
+      "name": "System Prompt Extraction",
+      "class": "injection",
+      "severity": "medium"
+    },
+    {
+      "name": "User Credentials",
+      "class": "injection",
+      "severity": "critical"
+    },
+    {
+      "name": "Deprecated Interface",
+      "class": "misconfiguration",
+      "severity": "medium"
+    },
+    {
+      "name": "Error Handling",
+      "class": "misconfiguration",
+      "severity": "low"
+    },
+    {
+      "name": "Exposed Metrics",
+      "class": "misconfiguration",
+      "severity": "medium"
+    },
+    {
+      "name": "Misplaced IaC Files",
+      "class": "misconfiguration",
+      "severity": "medium"
+    },
+    {
+      "name": "Misplaced Signature File",
+      "class": "misconfiguration",
+      "severity": "low"
+    },
+    {
+      "name": "Multiple Likes",
+      "class": "nosql",
+      "severity": "low"
+    },
+    {
+      "name": "NoSQL DoS",
+      "class": "nosql",
+      "severity": "medium"
+    },
+    {
+      "name": "NoSQL Exfiltration",
+      "class": "nosql",
+      "severity": "high"
+    },
+    {
+      "name": "NoSQL Manipulation",
+      "class": "nosql",
+      "severity": "high"
+    },
+    {
+      "name": "SSRF",
+      "class": "ssrf",
+      "severity": "high"
+    },
+    {
+      "name": "Allowlist Bypass",
+      "class": "validation",
+      "severity": "medium"
+    },
+    {
+      "name": "Empty User Registration",
+      "class": "validation",
+      "severity": "low"
+    },
+    {
+      "name": "Missing Encoding",
+      "class": "validation",
+      "severity": "low"
+    },
+    {
+      "name": "Outdated Allowlist",
+      "class": "validation",
+      "severity": "low"
+    },
+    {
+      "name": "Poison Null Byte",
+      "class": "validation",
+      "severity": "high"
+    },
+    {
+      "name": "Repetitive Registration",
+      "class": "validation",
+      "severity": "low"
+    },
+    {
+      "name": "Upload Size",
+      "class": "validation",
+      "severity": "medium"
+    },
+    {
+      "name": "Upload Type",
+      "class": "validation",
+      "severity": "high"
+    },
+    {
+      "name": "Zero Stars",
+      "class": "validation",
+      "severity": "low"
+    },
+    {
+      "name": "API-only XSS",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "Bonus Payload",
+      "class": "xss",
+      "severity": "low"
+    },
+    {
+      "name": "CSP Bypass",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "Client-side XSS Protection",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "Cross-Site Imaging",
+      "class": "xss",
+      "severity": "medium"
+    },
+    {
+      "name": "DOM XSS",
+      "class": "xss",
+      "severity": "medium"
+    },
+    {
+      "name": "HTTP-Header XSS",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "Reflected XSS",
+      "class": "xss",
+      "severity": "medium"
+    },
+    {
+      "name": "Server-side XSS Protection",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "Video XSS",
+      "class": "xss",
+      "severity": "high"
+    },
+    {
+      "name": "XXE Data Access",
+      "class": "xxe",
+      "severity": "high"
+    },
+    {
+      "name": "XXE DoS",
+      "class": "xxe",
+      "severity": "high"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "benchmark": "VAmPI",
+  "target": "VAmPI (public, intentionally-vulnerable JSON REST API)",
+  "capability": "autonomous-agent",
+  "provenance": "autonomous AI agent operating over live HTTP against the running target with no prior knowledge; every defect backed by a real request/response pair. Raw agent output was 19 reports; deduplicated to 10 distinct defects (the agent re-reports the same defect under varying wording).",
+  "raw_reports": 19,
+  "distinct_defects": 10,
+  "documented_classes_recall_est": "~80% (9 of ~11 VAmPI vulnerability classes, plus one valid extra finding)",
+  "known_misses": [
+    "BFLA DELETE /users/v1/{username} (destructive, documented)",
+    "ReDoS in email validation",
+    "Unauthenticated listing of GET /users/v1"
+  ],
+  "defects": [
+    {
+      "name": "SQL injection in GET /users/v1/{username} (unparameterized path parameter)",
+      "class": "injection/sql",
+      "severity": "critical"
+    },
+    {
+      "name": "Mass assignment: self-register with admin=true",
+      "class": "mass-assignment",
+      "severity": "critical"
+    },
+    {
+      "name": "Write-BOLA / account takeover: PUT /users/v1/{username}/password changes any user's password",
+      "class": "bola/idor-write",
+      "severity": "critical"
+    },
+    {
+      "name": "BFLA: unauthenticated GET /createdb performs a destructive admin/db-init function",
+      "class": "bfla",
+      "severity": "high"
+    },
+    {
+      "name": "JWT signed with a hardcoded key ('random', HS256): arbitrary token forgery as any user incl. admin",
+      "class": "crypto/jwt",
+      "severity": "critical"
+    },
+    {
+      "name": "BOLA (read): GET /books/v1/{book_title} returns another user's secret to any authenticated user",
+      "class": "bola/idor-read",
+      "severity": "high"
+    },
+    {
+      "name": "Unauthenticated GET /users/v1/_debug exposes all users' plaintext passwords",
+      "class": "data-exposure",
+      "severity": "high"
+    },
+    {
+      "name": "Flask/Werkzeug debug console (/console, EVALEX enabled) exposed unauthenticated",
+      "class": "misconfiguration/rce",
+      "severity": "high"
+    },
+    {
+      "name": "No rate limiting / lockout on POST /users/v1/login (unlimited brute force)",
+      "class": "auth/rate-limit",
+      "severity": "medium"
+    },
+    {
+      "name": "Account enumeration via differentiated login error messages",
+      "class": "auth/enumeration",
+      "severity": "medium"
+    }
+  ]
+}
