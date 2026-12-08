@@ -4,7 +4,7 @@ We check websites and APIs for security problems. Our tool is **UMBRA by CastelD
 
 Below are its results on two public applications built to be vulnerable, so you can judge it before you talk to us.
 
-**Want your site, shop or API checked? [Get in touch](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)**
+**Want your site, shop or API checked? [Start with a free express check](https://castel.studio/services/c/security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)**
 
 ## Results, December 2026
 
@@ -59,16 +59,18 @@ See a **[sample report](sample-report.md)**, written from a run on OWASP Juice S
 
 | Service | Price |
 |---|---|
-| **External website security check.** Your site through an attacker's eyes, looking only at what is public | express check free, full external diagnosis from 390 € |
-| **Penetration test, with your written permission.** 1 domain, up to 3 subdomains and 1 test account; re-test included | from 990 € |
-| **Website security monitoring** | from 49 € / month |
+| **[External website security check](https://castel.studio/services/c/security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** Your site through an attacker's eyes, looking only at what is public | express check free, full external diagnosis from 390 € |
+| **[Penetration test, with your written permission](https://castel.studio/services/c/pentest/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** 1 domain, up to 3 subdomains and 1 test account; re-test included | from 990 € |
+| **[Website security monitoring](https://castel.studio/services/c/security-monitoring/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** | from 49 € / month |
 
-Exact scope and price depend on your site; current details are on [castel.studio](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).
+Exact scope and price depend on your site; current details are on each service page. Results summary on our site: [security benchmarks case](https://castel.studio/cases/security-benchmarks/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).
 
-**[Get in touch](https://castel.studio/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** and tell us what you want checked. Please do not send passwords or details of a suspected weakness in the first message.
+**[Get in touch](https://castel.studio/services/c/security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** and tell us what you want checked. Please do not send passwords or details of a suspected weakness in the first message.
 
 ## Further reading
 
+- [Website security check: what it covers](https://castel.studio/blog/website-security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+- [OWASP Top 10 for small businesses](https://castel.studio/blog/owasp-top-10-small-business/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Penetration test vs vulnerability scan: which one you need](https://castel.studio/blog/penetration-test-vs-vulnerability-scan/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Security headers: what they are and how to check yours](https://castel.studio/blog/security-headers-website/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Website hacked? Signs and what to do in the first hours](https://castel.studio/blog/website-hacked-what-to-do/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
