@@ -1,6 +1,8 @@
 # UMBRA benchmarks
 
-We check websites and APIs for security problems. Our tool is **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine. Every finding is checked by hand before it reaches you.
+We check websites and APIs for security problems. Our tool is **UMBRA by CastelDazur**, AI-assisted security-testing software that runs on our own machine. In every paid check, a person verifies each finding before it reaches you.
+
+**Want to look yourself first?** [Six commands to check your own site from the outside](guides/check-your-site-from-outside.md), about fifteen minutes.
 
 Below are its results on two public applications built to be vulnerable, so you can judge it before you talk to us.
 
@@ -43,7 +45,7 @@ Data: [`data/vampi.json`](data/vampi.json).
 - **Details for developers.** For each problem: where it is, how to reproduce it, how serious it is, and a concrete fix.
 - **A re-test.** After you fix, we check the fixes and update the report.
 
-Findings are described in the terms security teams use: CWE, OWASP Top 10:2025, OWASP WSTG test IDs and CVSS 4.0 scores.
+Findings are described in the terms security teams use: CWE, OWASP Top 10, OWASP WSTG 4.2 and CVSS v3.1 scores with the vector. The sample report also shows CVSS 4.0.
 
 See a **[sample report](sample-report.md)**, written from a run on OWASP Juice Shop.
 
@@ -51,8 +53,8 @@ See a **[sample report](sample-report.md)**, written from a run on OWASP Juice S
 
 - **Active testing only with written permission** from the owner of the site, within an agreed list of targets and an agreed time window. The outside check looks only at what is already public.
 - **Nothing destructive.** No denial of service, no deleting or changing data, no social engineering, no testing of third-party platforms you do not control.
-- **Your data stays with us.** Testing runs on our machine in France (EU). A second AI model double-checks findings, and before anything is sent to it, personal data, credentials and tokens are masked on our machine.
-- **Every finding is reproduced by hand.** If we cannot reproduce it, it is not in your report.
+- **Where AI is used.** Testing runs from our machine in France, and the main analysis uses our own local model. Cloud AI models are used for specific questions, to double-check findings, and when the local model is busy. Passwords of the test accounts are replaced with placeholders before any request to a model. We recommend a test environment with made-up data.
+- **A person confirms every finding in a paid report,** with evidence. The free express check is an automatic list.
 - **Confidential by default.** The report goes only to you. Nothing is published without your written consent.
 
 ## Services
@@ -60,8 +62,8 @@ See a **[sample report](sample-report.md)**, written from a run on OWASP Juice S
 | Service | Price |
 |---|---|
 | **[External website security check](https://castel.studio/services/c/security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** Your site through an attacker's eyes, looking only at what is public | express check free, full external diagnosis from 390 € |
-| **[Penetration test, with your written permission](https://castel.studio/services/c/pentest/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** 1 domain, up to 3 subdomains and 1 test account; re-test included | from 990 € |
-| **[Website security monitoring](https://castel.studio/services/c/security-monitoring/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)** | from 49 € / month |
+| **[Penetration test, with your written permission](https://castel.studio/services/c/pentest/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** A website or small shop (1 domain, up to 3 subdomains, 1 test account), or a web application with its API and 2 user roles; re-test included | from 990 € |
+| **[Website security monitoring](https://castel.studio/services/c/security-monitoring/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).** A monthly outside check, and a warning when your software appears on the CISA list of actively exploited vulnerabilities | from 49 € / month |
 
 Exact scope and price depend on your site; current details are on each service page. Results summary on our site: [security benchmarks case](https://castel.studio/cases/security-benchmarks/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks).
 
@@ -69,6 +71,9 @@ Exact scope and price depend on your site; current details are on each service p
 
 ## Further reading
 
+- [Website security check: what it covers](https://castel.studio/blog/website-security-check/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+- [OWASP Top 10 for a small business](https://castel.studio/blog/owasp-top-10-small-business/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
+- [Known exploited vulnerabilities (KEV)](https://castel.studio/blog/known-exploited-vulnerabilities-kev/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Penetration test vs vulnerability scan: which one you need](https://castel.studio/blog/penetration-test-vs-vulnerability-scan/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Security headers: what they are and how to check yours](https://castel.studio/blog/security-headers-website/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
 - [Website hacked? Signs and what to do in the first hours](https://castel.studio/blog/website-hacked-what-to-do/?utm_source=github&utm_medium=readme&utm_campaign=umbra-benchmarks)
@@ -78,6 +83,7 @@ Exact scope and price depend on your site; current details are on each service p
 | File | What it is |
 |---|---|
 | [`sample-report.md`](sample-report.md) | Sample audit report (Juice Shop, three findings) |
+| [`guides/`](guides/) | Checks you can run on your own site |
 | [`METHODOLOGY.md`](METHODOLOGY.md) | How the benchmark numbers were measured |
 | [`data/`](data/) | Raw results as JSON |
 
